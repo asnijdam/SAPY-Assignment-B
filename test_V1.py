@@ -10,3 +10,4 @@ import pandas as pd, geopandas as gpd
 
 #this is me bullshitting code to test github 
 variable_b= 8
+variable_a = 78
