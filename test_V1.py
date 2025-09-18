@@ -9,4 +9,4 @@ Created on Thu Sep 18 13:19:28 2025
 import pandas as pd, geopandas as gpd 
 
 #this is me bullshitting code to test github 
-s
+variable_b= 8
